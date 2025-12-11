@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Alternativa Moderna (Vanilla JS)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  <main class="card">
+
+    <!-- ===============================
+          TÍTULO Y DESCRIPCIÓN PRINCIPAL
+    ================================== -->
+    <h1>Alternativa Moderna a Spry: Fetch + Plantillas (Vanilla JS)</h1>
+
+    <p>
+      Hoy, la tarea de traer datos y mostrarlos se resuelve sin librerías externas, 
+      usando la función nativa <strong>fetch()</strong> de JavaScript para obtener los datos 
+      y las <strong>Plantillas de Texto</strong> para construir el HTML dinámicamente.
+    </p>
+
+
+    <!-- ===============================
+              DEMOSTRACIÓN (FETCH)
+    ================================== -->
+    <div class="demo-container">
+      <button id="cargar">Cargar Productos</button>
+      <ul id="lista"></ul>
+    </div>
+
+
+    <!-- ===============================
+                 EXPLICACIÓN
+    ================================== -->
+    <h2>Análisis del Código JavaScript</h2>
+
+    <p>
+      Aquí reemplazamos las antiguas etiquetas <code>spry:repeat</code> usando 
+      <code>.map()</code> para recorrer datos JSON y <code>.join('')</code> para unir la salida HTML.
+      Esto permite generar listas dinámicas sin librerías externas.
+    </p>
+
+    <!-- BLOQUE DE CÓDIGO EJEMPLIFICADO -->
+    <pre class="codigo">
+&lt;script&gt;
+  const plantilla = (p) => {
+    return `&lt;li&gt;${p.nombre} — ₡${p.precio.toLocaleString('es-CR')}&lt;/li&gt;`;
+  };
+&lt;/script&gt;
+    </pre>
+
+
+    <!-- ===============================
+                MENÚ PRINCIPAL
+    ================================== -->
+    <section class="volver">
+      <a class="btn-menu" href="../index.html">⬅ Volver al Menú Principal</a>
+    </section>
+
+  </main>
+
+
+  <!-- ===============================
+                SCRIPT REAL
+  ================================== -->
+  <script>
+    const btn = document.getElementById('cargar');
+    const lista = document.getElementById('lista');
+
+    // Plantilla para construir cada <li>
+    const plantilla = (p) =>
+      `<li>${p.nombre} — ₡${p.precio.toLocaleString('es-CR')}</li>`;
+
+    btn.addEventListener('click', async () => {
+      btn.disabled = true;
+      btn.textContent = 'Cargando...';
+
+      // Simulación de un fetch remoto
+      await new Promise(r => setTimeout(r, 700));
+
+      const productos = [
+        { id: 1, nombre: 'Café chorreado', precio: 1800 },
+        { id: 2, nombre: 'Tamales', precio: 1200 },
+        { id: 3, nombre: 'Pan casero',  precio: 900 },
+      ];
+
+      lista.innerHTML = productos.map(plantilla).join('');
+
+      btn.textContent = 'Recargar';
+      btn.disabled = false;
+    });
+  </script>
+
+</body>
+</html>

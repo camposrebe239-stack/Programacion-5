@@ -1,0 +1,126 @@
+/* ======================================
+      ESTILO PARA GUÍA DE HIPERVÍNCULOS
+   ====================================== */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #5a189a, #240046);
+  color: #f4eaff;
+  margin: 0;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.guia-container {
+  max-width: 900px;
+  width: 90%;
+  margin: 2rem auto;
+  background: rgba(255,255,255,0.08);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+  backdrop-filter: blur(10px);
+}
+
+/* --- TÍTULOS --- */
+h1 {
+  text-align: center;
+  color: #ffd9ff;
+  font-size: 2rem;
+  text-shadow: 0 0 12px rgba(255,255,255,0.25);
+}
+
+h2 {
+  color: #f8dfff;
+  margin-top: 1.8rem;
+  margin-bottom: .7rem;
+}
+
+/* --- SECCIONES --- */
+.categoria-enlace {
+  margin-bottom: 1.7rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+/* --- LISTAS --- */
+ul {
+  padding-left: 1.2rem;
+}
+
+ul li {
+  margin: .5rem 0;
+}
+
+/* --- ENLACES --- */
+a {
+  color: #ffb3ff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ffd4ff;
+  text-shadow: 0 0 8px #ffb8ff;
+}
+
+/* --- SECCIONES DE DESTINO --- */
+#seccion1, #seccion2, #seccion3 {
+  background: rgba(255,255,255,0.12);
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-top: 2rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+#seccion1 a,
+#seccion2 a {
+  display: inline-block;
+  margin-top: 0.8rem;
+  background: #9d4edd;
+  color: white;
+  padding: .6rem 1.2rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#seccion1 a:hover,
+#seccion2 a:hover {
+  background: #c77dff;
+  transform: scale(1.05);
+}
+
+/* --- BOTÓN VOLVER AL MENÚ PRINCIPAL --- */
+#seccion3 ul {
+  list-style: none;
+  padding-left: 0;
+  text-align: center;
+}
+
+#seccion3 li a {
+  display: inline-block;
+  padding: .9rem 1.6rem;
+  background: #ff6ee7;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#seccion3 li a:hover {
+  background: #ff89f0;
+  transform: scale(1.05);
+}
+
+/* --- HR SEPARADOR --- */
+hr {
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,0.2);
+  margin: 2rem 0;
+}
+

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Interacción con Eventos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="vista-eventos">
+    <header>
+      <h1>Interacción con el Usuario</h1>
+      <p>
+        En esta guía veremos cómo JavaScript detecta y responde a diferentes 
+        acciones realizadas por el usuario. Probá los elementos y observá lo que ocurre.
+      </p>
+    </header>
+
+    <!-- BLOQUE 1 -->
+    <section class="bloque">
+      <h2>1. Eventos de Clic</h2>
+      <p>
+        Los botones pueden ejecutar funciones simples o iniciar tareas que toman tiempo.  
+        Probá los botones y observá las respuestas.
+      </p>
+
+      <div class="acciones">
+        <button id="btnSimple">Presionar</button>
+        <button id="btnCarga">Simular Proceso</button>
+      </div>
+    </section>
+
+    <!-- BLOQUE 2 -->
+    <section class="bloque">
+      <h2>2. Cambios en Entradas</h2>
+      <p>
+        El evento <code>input</code> se activa cada vez que escribís algo en un campo.  
+        Es ideal para validaciones en tiempo real.
+      </p>
+
+      <div class="acciones">
+        <input id="campoTexto" type="text" placeholder="Escribí algo..." />
+      </div>
+    </section>
+
+    <!-- BLOQUE 3 -->
+    <section class="bloque">
+      <h2>3. Movimiento del Mouse y Foco</h2>
+      <p>
+        Algunos elementos reaccionan cuando el puntero entra o sale, o cuando reciben foco.
+      </p>
+
+      <div class="acciones">
+        <div id="zona" tabindex="0" class="area-interactiva">
+          Zona Interactiva
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOQUE 4 -->
+    <section class="bloque">
+      <h2>Registros de Actividad</h2>
+      <p>Todos los eventos capturados aparecerán aquí:</p>
+      <pre id="panelLog"></pre>
+    </section>
+    <!-- BLOQUE 5 -->
+    <section class="bloque">
+    <div class="acciones">
+    <a href="../index.html" class="btn-menu">Volver al Menú Principal</a>
+  </div>
+</section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

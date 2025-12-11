@@ -1,0 +1,133 @@
+/* =======================================
+        ESTILO MODERNO PARA VANILLA JS
+   ======================================= */
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #5a189a, #240046);
+  color: #f4eaff;
+  margin: 0;
+  padding: 2rem;
+  min-height: 100vh;              /* Para evitar cortes */
+  overflow-x: hidden;             /* Evita scroll lateral */
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.card {
+  max-width: 900px;
+  width: 90%;
+  margin: 2rem auto;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+  backdrop-filter: blur(10px);
+  box-sizing: border-box;         /* Evita cortes internos */
+}
+
+/* --- TITULOS --- */
+h1 {
+  text-align: center;
+  color: #fce8ff;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 12px rgba(255,255,255,0.25);
+}
+
+h2 {
+  margin-top: 2rem;
+  margin-bottom: .6rem;
+  color: #f4dfff;
+}
+
+/* --- PARRAFOS --- */
+p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* --- DEMO Y BOTÓN DE CARGA --- */
+.demo-container {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+#cargar {
+  padding: 0.9rem 1.6rem;
+  background: #9d4edd;
+  border: none;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+#cargar:hover {
+  background: #c77dff;
+  transform: scale(1.05);
+}
+
+#cargar:disabled {
+  background: #6c3aae;
+  opacity: 0.7;
+}
+
+/* --- LISTA DE PRODUCTOS --- */
+#lista {
+  margin-top: 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+#lista li {
+  background: rgba(255,255,255,0.15);
+  margin: 0.5rem auto;
+  padding: 0.8rem 1rem;
+  width: 260px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 500;
+  transition: 0.2s ease-in-out;
+}
+
+#lista li:hover {
+  transform: scale(1.04);
+  background: rgba(255,255,255,0.25);
+}
+
+/* --- BLOQUE DEL CÓDIGO EJEMPLO --- */
+pre.codigo {
+  background: rgba(0,0,0,0.25);
+  padding: 1rem;
+  border-radius: 12px;
+  color: #e6d7ff;
+  font-family: Consolas, monospace;
+  overflow-x: auto;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.4);
+}
+
+/* --- BOTÓN VOLVER AL MENÚ PRINCIPAL --- */
+.volver {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+.btn-menu {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  background: #ff6ee7;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.btn-menu:hover {
+  background: #ff89f0;
+  transform: scale(1.05);
+}

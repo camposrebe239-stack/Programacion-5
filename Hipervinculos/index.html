@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Guía de Hipervínculos – Programación Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+  <main class="guia-container">
+    <h1>Guía Práctica de Hipervínculos </h1>
+
+    <!-- TIPOS DE ENLACES -->
+
+    <section class="categoria-enlace">
+      <h2>Tipo 1: Vínculos Internos (Anclas)</h2>
+      <ul>
+        <li><a href="#seccion1">Ir a Sección 1</a></li>
+        <li><a href="#seccion2">Ir a Sección 2</a></li>
+      </ul>
+    </section>
+
+    <section class="categoria-enlace">
+      <h2>Tipo 2: Vínculos Externos</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+            Abrir GitHub de Rebeca en nueva pestaña
+          </a>
+        </li>
+        <li><a href="https://www.google.com">Ir a Google en la misma pestaña</a></li>
+      </ul>
+    </section>
+
+    <section class="categoria-enlace">
+      <h2>Tipo 3: Vínculos de Descarga</h2>
+      <ul>
+        <li><a href="img/imageh.png" download>Descargar Imagen</a></li>
+      </ul>
+    </section>
+
+    <section class="categoria-enlace">
+      <h2>Tipo 5: Vínculos Especiales</h2>
+      <ul>
+        <li><a href="mailto:Camposrebe239@gmail.com">Enviar correo</a></li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <!-- SECCIONES DE DESTINO -->
+
+    <section id="seccion1">
+      <h2>Destino: Sección 1</h2>
+      <p>¡Llegaste a la sección 1 usando un ancla!</p>
+      <a href="#top">Volver arriba</a>
+    </section>
+
+    <section id="seccion2">
+      <h2>Destino: Sección 2</h2>
+      <p>¡Llegaste a la sección 2 usando un ancla!</p>
+      <a href="#top">Volver arriba</a>
+    </section>
+
+    <section id="seccion3">
+      <h2>Volver al menú principal</h2>
+      <ul>
+        <li><a href="../index.html">Volver</a></li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+</html>
